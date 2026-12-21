@@ -1,6 +1,10 @@
 package com.ashok.campaignmanagementapi.domain.campaign.aggregate;
 
-import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.*;
+import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.CampaignName;
+import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.CampaignPeriod;
+import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.ChannelType;
+import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.TemplateId;
+import com.ashok.campaignmanagementapi.domain.campaign.valueobjects.AudienceId;
 
 import java.util.Map;
 import java.util.Objects;
